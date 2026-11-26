@@ -5,11 +5,18 @@ My name is Josha Paonaskar (AKA *IntoTheStorm880*) and welcome to my github!
 ## Project Highlights
 
 ### neural-bos
-Using simulated denity fields to generate BOS-images showed very promissing success but was prone to overfitting.
 
+#### Introduction
+An attempt to use an Image-to-Image network to create a same resolution schlieren density map
+
+#### Updates
+Trained for 100 epochs with larger augmentations. Strong generation with only small noise in output for synthetic images
+![BOS GAN Training](https://github.com/JPaonaskar/neural-bos/blob/main/figures/BOS_GAN_0-100.png)
+
+#### Current Results
 ![Results](https://github.com/JPaonaskar/JPaonaskar/blob/main/images/candle.gif)
 
-Input, gound truth, three point gaussing, and Neural-BOS respectively
+Input, ground truth, three point gaussing, and Neural-BOS respectively
 
 ### Background Oriented Schlieren (BOS)
 ![Airflow from a Candle](https://github.com/JPaonaskar/JPaonaskar/blob/main/images/BOS.gif)
